@@ -1,5 +1,5 @@
 {
  "ref": "S1N search (S1N-PROG), December 2026: one point removed from S1N's circle n=58 configuration (submitted in PR #458; the fourth-best single removal), then sequential-LP max-min re-optimisation in the disk; all C(57,3) triangles checked in exact big-integer arithmetic",
  "credit": "Juan Luis Linares, December 2026",
- "note": "Found with S1N, Juan Luis Linares's own tool system, with AI assistance (Claude, Anthropic). Coordinates are the double-precision optimum truncated toward zero (20 decimals, zero-padded to 30) and checked exactly inside the disk."
+ "note": "Found with S1N, Juan Luis Linares's own tool system, with AI assistance (Claude, Anthropic). Coordinates are the double-precision optimum truncated toward zero (20 decimals, zero-padded to 30) and checked exactly inside the disk. Starting configuration: S1N's circle n=58 configuration (PR #458), itself built from Nathan Sudermann-Merx's circle n=59 configuration; with thanks to Nathan Sudermann-Merx, whose configurations made this improvement possible."
 }
