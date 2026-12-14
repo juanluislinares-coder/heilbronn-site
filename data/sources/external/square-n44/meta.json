@@ -1,5 +1,5 @@
 {
-  "ref": "S1N TK-2231, December 2026. Starts from Nathan Sudermann-Merx's November 2026 square n=44 configuration as published here.",
-  "credit": "Juan Luis Linares, December 2026",
-  "note": "Starting from Nathan Sudermann-Merx's published arrangement, S1N perturbed pairs under exact diagonal reflection, optimized with sequential linear programming and polished with damped Gauss–Newton. The submitted coordinates retain 45 decimal places."
+  "ref": "Nathan Sudermann-Merx search campaign, November 2026; coordinates refined by Juan Luis Linares (S1N TK-2231), December 2026.",
+  "credit": "Nathan Sudermann-Merx, November 2026",
+  "note": "Coordinates refined by Juan Luis Linares, December 2026. Starting from Nathan Sudermann-Merx's published arrangement, S1N perturbed pairs under exact diagonal reflection, optimized with sequential linear programming and polished with damped Gauss–Newton. The minimum area rises by about 7.0e-15, and the configuration now has exact diagonal reflection symmetry. The submitted coordinates keep 45 decimal places."
 }
